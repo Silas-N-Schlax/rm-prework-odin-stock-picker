@@ -46,7 +46,7 @@ git clone https://github.com/Silas-N-Schlax/rm-prework-odin-stock-picker.git
 Navigate to the project directory:
 
 ```bash
-cd rm-prework-odin-stock-picker.git
+cd rm-prework-odin-stock-picker
 ```
 
 Run `ruby lib/stock-picker.rb` in your terminal.
